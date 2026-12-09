@@ -1,7 +1,9 @@
-#main file
+import pandas as pd
 
-print("hello")
+data = pd.read_csv("Hdset.csv")
 
-print("newly added shit")
+print(data.head(10));
 
-print("added shit in github")
+data.info()
+
+print(data.isnull().sum())
